@@ -1,4 +1,4 @@
-# Hi, I'm Nikola Tom 👋
+# Nikola Tom
 
 **Bioinformatician & clinical data scientist** · Postdoctoral researcher, CLL Laboratory, Department of Haematology, Rigshospitalet (Copenhagen University Hospital) · Visiting researcher, Danish Cancer Institute
 
